@@ -4,222 +4,265 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SACR | South Africans for Constitutional Reform</title>
-  <meta name="description" content="A temporary, citizen-led civic body dedicated to reforming South Africa's constitution to prioritize citizens and enforce accountability." />
+  <meta name="description" content="South Africans for Constitutional Reform - A citizen-led movement." />
+  <meta property="og:title" content="South Africans for Constitutional Reform" />
+  <meta property="og:description" content="A 100% citizen-led, temporary civic body designed to intervene in the 2025 public engagement cycle." />
+  <meta property="og:image" content="https://www.sacr.com/assets/SACR Logo.png" />
+  <meta property="og:url" content="https://www.sacr.com" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="icon" href="assets/SACR Logo.png" type="image/png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <!-- Floating Logo -->
+  <div class="floating-logo">
+    <a href="index.html">
+      <img src="assets/SACR Logo.png" alt="SACR Logo" />
+    </a>
+  </div>
+
   <!-- Navigation -->
   <header class="nav-bar">
-    <div class="container nav-container">
-      <a href="/" class="nav-logo" aria-label="SACR Homepage">
-        <img src="assets/SACR Logo.png" alt="SACR Logo" />
-        SACR
-      </a>
-      <nav class="nav-links" aria-label="Main Navigation">
-        <a href="about.html" class="nav-link">About</a>
-        <a href="#events" class="nav-link">Events</a>
-        <a href="proposals.html" class="nav-link">Proposals</a>
-        <a href="about.html#leadership" class="nav-link">Leadership</a>
+    <div class="container">
+      <nav class="nav-pill" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link active">HOME</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="proposals.html" class="nav-link">PROPOSALS</a>
+        <a href="donate.html" class="nav-link">DONATE</a>
       </nav>
-      <div class="nav-actions">
-        <a href="#petition" class="btn btn-outline" aria-label="Sign Petition">Sign Petition</a>
-        <a href="#donate" class="btn btn-primary" aria-label="Donate">Donate</a>
-      </div>
-      <button class="menu-icon" aria-label="Toggle Navigation Menu">
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </header>
 
   <!-- Hero Section -->
   <section class="hero">
-    <div class="container reveal">
-      <h1>Reform South Africa's Constitution and Prioritise Citizens</h1>
-        <div class="hero-actions">
-          <a href="#petition" class="btn btn-primary">Sign the Petition</a>
-          <a href="proposals.html" class="btn btn-outline">Read Our Proposals</a>
-        </div>
+    <div class="container hero-content reveal">
+      <h2>A CITIZEN-LED CIVIC BODY MANDATE:</h2>
+      <h1>RESTORE SOVEREIGNTY.<br>REFORM THE CONSTITUTION.</h1>
+      <p>Championing meaningful, research-backed changes that<br>prioritize citizens and reform the nation.</p>
     </div>
   </section>
 
-  <!-- Mission Section -->
-  <section id="about" class="mission container reveal">
-    <h2>Join us in our mission to reform the constitution and enforce accountability.</h2>
-    <a href="about.html" class="btn btn-dark">Learn more</a>
-    
-    <div class="mission-split reveal delay-1">
-      <div class="mission-quote">
-        "A 100% citizen-led, temporary civic body designed to intervene in the 2025 public engagement cycle."
-      </div>
-      <div class="mission-text">
-        <p style="margin-bottom: 1rem;"><strong>South Africans for Constitutional Reform (SACR)</strong> argues that the current constitutional framework no longer serves the material, economic, or security interests of indigenous and legally naturalized South African citizens.</p>
-        <p>Our mandate is one of planned obsolescence—we exist exclusively to secure structural reforms and will dissolve once our objectives are achieved. We demand a State that prioritizes its citizens in socio-economic resource allocation and immigration laws.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Impact Section -->
-  <section id="impact" class="impact">
-    <div class="container reveal impact-container">
-      <h2>Over <span id="signature-count" data-target="30138">30,138</span> signatures</h2>
-      <p>Verified citizens submitted to the Joint Constitutional Review Committee (CRC)</p>
-      <a href="proposals.html" class="btn btn-dark">Our Impact</a>
-    </div>
-  </section>
-
-  <!-- CTA Banner -->
-  <section id="donate" class="cta-banner">
-    <div class="container reveal">
-      <h2>Support constitutional reform where it's needed most.</h2>
-      <div class="cta-widget-wrapper">
-        <div class="cta-widget">
-          <h3>Make a difference.</h3>
-          <form onsubmit="event.preventDefault();">
-            <div class="donate-frequency">
-              <button type="button" class="btn btn-dark freq-btn active">One-time</button>
-              <button type="button" class="btn btn-outline freq-btn">Monthly</button>
+  <!-- Dashboard Section -->
+  <section class="dashboard-wrapper reveal delay-1">
+    <div class="container">
+      <div class="dashboard">
+        <div class="dashboard-title">DATA VERIFICATION DASHBOARD</div>
+        <div class="dashboard-content">
+          <div class="dashboard-left">
+            <div class="signature-count">
+              <span class="bracket red-bracket">(</span>
+              <span class="count" id="signature-count" data-target="30138">30,138</span>
+              <span class="bracket red-bracket">)</span>
             </div>
-            <div class="donate-options">
-              <button type="button" class="btn btn-outline" data-amount="50">R50</button>
-              <button type="button" class="btn btn-outline" data-amount="100">R100</button>
-              <button type="button" class="btn btn-outline selected" data-amount="250">R250</button>
-              <button type="button" class="btn btn-outline" data-amount="500">R500</button>
-              <button type="button" class="btn btn-outline" data-amount="1000">R1000</button>
-              <button type="button" class="btn btn-outline custom-btn">Custom</button>
-            </div>
-            <div class="custom-amount-wrapper">
-              <input type="number" id="custom-amount" placeholder="Enter custom amount (R)" min="10" />
-            </div>
-            <button type="submit" class="btn btn-dark donate-submit">Donate via BackaBuddy</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
+            <div class="verified-text">VERIFIED SIGNATURES</div>
+          </div>
+          <div class="dashboard-right">
 
-  <!-- Petition Section -->
-  <section id="petition" class="container reveal petition-section">
-    <h2>Sign the Petition</h2>
-    <p>Join over 30,000 citizens in demanding a State that prioritizes its people. Add your voice to the constitutional reform movement.</p>
-    <form class="petition-form">
-      <input type="text" placeholder="Full Name" required />
-      <input type="email" placeholder="Email Address" required />
-      <input type="text" placeholder="South African ID Number" required />
-      <button type="submit" class="btn btn-dark">Submit Signature</button>
-    </form>
-  </section>
-
-  <!-- Proposals Section -->
-  <section id="proposals" class="proposals container">
-    <div class="proposals-header reveal" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem;">
-      <div>
-        <h2>Key Proposals</h2>
-        <p>Our core demands to restructure the State's obligations to its people.</p>
-      </div>
-      <a href="proposals.html" class="btn btn-outline" style="color: var(--color-primary); border-color: var(--color-primary);">View Full Library</a>
-    </div>
-    
-    <div class="cards-grid reveal delay-1">
-        <div class="card" style="background-image: url('assets/sacr_card_1_1781404683930.png');">
-          <div class="card-overlay"></div>
-          <div class="card-content">
-            <h3>Re-defining the Preamble</h3>
-            <p>Prioritizing indigenous and naturalized citizens.</p>
-            <a href="proposals.html" class="btn btn-outline" style="display: block; width: 100%; text-align: center; margin-top: 1rem;">Read Proposal</a>
+            <div class="doc-item">
+              <div class="doc-icon jpg-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8.5" cy="8.5" r="1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="m21 15-5-5L5 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>JPG</span>
+              </div>
+              <div class="doc-info">
+                <div class="doc-title">SACR Logo.jpg</div>
+                <div class="doc-desc">Verifying Brand & Verification<br>SACR corporate governance a. AWM Logo.jpg</div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="card" style="background-image: url('assets/sacr_card_2_1781404696723.png');">
-          <div class="card-overlay"></div>
-          <div class="card-content">
-            <h3>Electoral Restructuring</h3>
-            <p>Demanding direct accountability and removing party lists.</p>
-            <a href="proposals.html" class="btn btn-outline" style="display: block; width: 100%; text-align: center; margin-top: 1rem;">Read Proposal</a>
-          </div>
-        </div>
-        <div class="card" style="background-image: url('assets/immigration_nexus_bg.png');">
-          <div class="card-overlay"></div>
-          <div class="card-content">
-            <h3>Immigration Nexus</h3>
-            <p>Strict policy interventions on border control.</p>
-            <a href="proposals.html" class="btn btn-outline" style="display: block; width: 100%; text-align: center; margin-top: 1rem;">Read Proposal</a>
-          </div>
-        </div>
+      </div>
     </div>
   </section>
 
-
-
-  <!-- Events Section -->
-  <section id="events" class="events container reveal">
-    <div class="proposals-header">
-      <h2>Upcoming Events</h2>
-      <p>Join us on the ground and participate in our upcoming engagements.</p>
+  <!-- Key Demands Section -->
+  <section class="key-demands container reveal delay-2">
+    <h2>OUR KEY DEMANDS</h2>
+    <div class="demands-grid">
+      <!-- Card 1 -->
+      <div class="demand-card card-yellow">
+        <div class="card-inner">
+          <div class="demand-icon">
+            <img src="assets/card_preamble_1781474790608.png" alt="Handshake" width="64" height="64" style="mix-blend-mode: multiply; object-fit: contain;">
+          </div>
+          <h3>RE-DEFINING THE PREAMBLE</h3>
+          <h4>PRIORITIZE LEGAL CITIZENS</h4>
+          <p>Correct persistent misinterpretation of Section 1 and Preamble.</p>
+          <a href="proposals.html#preamble" class="read-more">READ DETAILED PROPOSAL</a>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="demand-card card-green">
+        <div class="card-inner">
+          <div class="demand-icon">
+            <img src="assets/card_socio_1781474800097.png" alt="Socio-Economic" width="64" height="64" style="mix-blend-mode: multiply; object-fit: contain;">
+          </div>
+          <h3>SOCIO-ECONOMIC RIGHTS</h3>
+          <h4>CITIZEN-PRIORITY RESOURCE ALLOCATION</h4>
+          <p>Direct limited public funds (cites Fiscus burden, Section 26(2)) to citizen-only housing, healthcare.</p>
+          <a href="proposals.html#socio" class="read-more">READ DETAILED PROPOSAL</a>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="demand-card card-red">
+        <div class="card-inner">
+          <div class="demand-icon">
+            <img src="assets/card_punishment_1781474810156.png" alt="Gavel" width="64" height="64" style="mix-blend-mode: multiply; object-fit: contain;">
+          </div>
+          <h3>CAPITAL PUNISHMENT</h3>
+          <h4>TARGETED EXCEPTIONS FOR HEINOUS CRIMES</h4>
+          <p>Reinstate death penalty for serial murder, rape, femicide to restore societal order.</p>
+          <a href="proposals.html#criminal" class="read-more">READ DETAILED PROPOSAL</a>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="demand-card card-blue">
+        <div class="card-inner">
+          <div class="demand-icon">
+            <img src="assets/card_electoral_1781474818325.png" alt="Vote" width="64" height="64" style="mix-blend-mode: multiply; object-fit: contain;">
+          </div>
+          <h3>ELECTORAL RESTRUCTURING</h3>
+          <h4>DIRECT CITIZEN VOICE</h4>
+          <p>Direct election for President, Premiers, and Mayors. Citizen-initiated referendums.</p>
+          <a href="proposals.html#electoral" class="read-more">READ DETAILED PROPOSAL</a>
+        </div>
+      </div>
     </div>
-    <div class="event-card">
-      <h3>National Constitutional Dialogue</h3>
-      <p>August 2026 &bull; Virtual & In-Person</p>
-      <button class="btn btn-outline btn-event" onclick="alert('Event registration will open soon. Please sign our petition in the meantime!');">Register Interest</button>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="timeline-section container reveal delay-1">
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+      
+      <div class="timeline-step">
+        <div class="step-icon">
+          <img src="assets/timeline_digital_1781474840917.png" alt="Digital" width="48" height="48" style="mix-blend-mode: multiply; object-fit: contain; border-radius: 50%;" loading="lazy">
+        </div>
+        <div class="step-text">Digital<br>Catalysis</div>
+      </div>
+      
+      <div class="timeline-step">
+        <div class="step-icon">
+          <img src="assets/timeline_signatures_1781474849754.png" alt="Document" width="48" height="48" style="mix-blend-mode: multiply; object-fit: contain; border-radius: 50%;" loading="lazy">
+        </div>
+        <div class="step-text">Verified<br>Signatures<br><span>(30,138 signatures)</span></div>
+      </div>
+      
+      <div class="timeline-step">
+        <div class="step-icon">
+          <img src="assets/timeline_hearing_1781474858833.png" alt="Scale" width="48" height="48" style="mix-blend-mode: multiply; object-fit: contain; border-radius: 50%;" loading="lazy">
+        </div>
+        <div class="step-text">Parliamentary<br>Hearing<br><span>(JCRC)</span></div>
+      </div>
+      
+      <div class="timeline-step">
+        <div class="step-icon">
+          <img src="assets/timeline_court_1781474868699.png" alt="Gavel" width="48" height="48" style="mix-blend-mode: multiply; object-fit: contain; border-radius: 50%;" loading="lazy">
+        </div>
+        <div class="step-text">High Court<br>Filing</div>
+      </div>
+      
+      <div class="timeline-step">
+        <div class="step-icon">
+          <img src="assets/timeline_litigation_1781474877521.png" alt="Certificate" width="48" height="48" style="mix-blend-mode: multiply; object-fit: contain; border-radius: 50%;" loading="lazy">
+        </div>
+        <div class="step-text">Current<br>Litigation<br>Support</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Sections (Feed then Support) -->
+  <section class="bottom-sections reveal delay-2">
+    <!-- Live Campaign Feed -->
+    <div class="feed-section container">
+      <h2>LIVE CAMPAIGN FEED</h2>
+      <div class="feeds-container">
+        <!-- TikTok Feed -->
+        <div class="feed-item tiktok-feed">
+          <div class="feed-header">
+            <div class="feed-user">
+              <div class="feed-avatar tiktok-avatar"><img src="https://api.iconify.design/logos:tiktok-icon.svg" alt="TikTok" width="20"></div>
+              <div class="user-info">
+                <strong>TikTok</strong>
+                <span>@Mthombeni</span>
+              </div>
+            </div>
+            <button class="following-btn">Following</button>
+          </div>
+          <div class="feed-content-placeholder" style="background: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&q=80') center/cover; height: 120px; border-radius: 8px;">
+             <!-- Placeholder video image -->
+          </div>
+        </div>
+        
+        <!-- X Feed -->
+        <div class="feed-item x-feed">
+          <div class="feed-header">
+            <div class="feed-user">
+              <div class="feed-avatar x-avatar"><img src="https://api.iconify.design/ri:twitter-x-fill.svg" alt="X" width="20"></div>
+              <div class="user-info">
+                <strong>X Twitter</strong>
+                <span>@X_Twitter</span>
+              </div>
+            </div>
+            <div class="x-close"><img src="https://api.iconify.design/mdi:close.svg" width="20"></div>
+          </div>
+          <div class="x-content">
+            <p>Official Freeza: Mthombeni exploring socio-economic post...</p>
+            <span class="x-date">245 days ago</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Support the Litigation -->
+    <div class="support-section">
+      <div class="support-overlay"></div>
+      <div class="container support-content">
+        <h2>SUPPORT THE LITIGATION</h2>
+        <p>Support our legal action against Parliamentary silence. Contribute to our BackaBuddy campaign to make a dramatic impact.</p>
+        <a href="donate.html" class="btn btn-red" style="text-decoration: none; display: inline-block;">CONTRIBUTE ON BACKABUDDY</a>
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="container reveal">
-      <div class="footer-grid">
-        <div>
-          <h3 class="footer-logo">
-            <img src="assets/SACR Logo.png" alt="SACR Logo" /> SACR
-          </h3>
-          <p class="footer-tagline">South Africans for Constitutional Reform</p>
-        </div>
-        <div>
-          <div class="footer-title">About</div>
-          <ul class="footer-links">
-            <li><a href="about.html">Our Mission</a></li>
-            <li><a href="about.html#leadership">Leadership</a></li>
-            <li><a href="#events">News</a></li>
-          </ul>
-        </div>
-        <div>
-          <div class="footer-title">Events</div>
-          <ul class="footer-links">
-            <li><a href="#events">Upcoming</a></li>
-            <li><a href="#proposals">Campaigns</a></li>
-          </ul>
-        </div>
-        <div>
-          <div class="footer-title">Get Involved</div>
-          <ul class="footer-links">
-            <li><a href="#petition">Sign Petition</a></li>
-            <li><a href="#donate">Donate</a></li>
-          </ul>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-logo-col">
+        <div class="footer-logo">
+          <img src="assets/SACR Logo.png" alt="SACR Logo" loading="lazy" />
+          <span>SACR</span>
         </div>
       </div>
-      <div class="footer-bottom">
-        <div>&copy; 2026 SACR. All rights reserved.</div>
-        <div style="display: flex; gap: 1rem;">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-        </div>
+      <div class="footer-col">
+        <h4>CONTACT</h4>
+        <p>+2758 203 468</p>
+        <p>info@sacr.com</p>
+        <p>www.sacr.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>SOCIAL MEDIA</h4>
+        <p><img src="https://api.iconify.design/mdi:facebook.svg?color=%23fff" width="16" style="vertical-align: middle; margin-right: 5px;" loading="lazy"> <a href="#">Facebook</a></p>
+        <p><img src="https://api.iconify.design/ri:twitter-x-fill.svg?color=%23fff" width="16" style="vertical-align: middle; margin-right: 5px;" loading="lazy"> <a href="#">Twitter/X</a></p>
+        <p><img src="https://api.iconify.design/logos:tiktok-icon.svg?color=%23fff" width="16" style="vertical-align: middle; margin-right: 5px;" loading="lazy"> <a href="#">TikTok</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>LINKS</h4>
+        <p><a href="#">Privacy Policy</a></p>
+        <p><a href="#">T&Cs</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; South Africans for Constitutional Reform</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a> | <a href="#">T&Cs</a>
       </div>
     </div>
   </footer>
-
-  <!-- Cookie Consent Banner -->
-  <div id="cookie-banner" class="cookie-banner">
-    <div class="cookie-content">
-      <p>We use cookies to improve your experience and ensure compliance with the Protection of Personal Information Act (POPIA). By continuing to use this site, you agree to our use of cookies and our <a href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
-    </div>
-    <div class="cookie-actions">
-      <button id="accept-cookies" class="btn btn-dark">Accept</button>
-      <button id="decline-cookies" class="btn btn-outline" style="color: var(--color-primary); border-color: #e5e7eb;">Decline</button>
-    </div>
-  </div>
 
   <script src="script.js"></script>
 </body>

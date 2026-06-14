@@ -151,7 +151,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (signatureCount) {
     const countObserver = new IntersectionObserver(countUpCallback, { threshold: 0.5 });
-    countObserver.observe(document.getElementById('impact'));
+    countObserver.observe(signatureCount);
   }
 
   // Donation Frequency Selection

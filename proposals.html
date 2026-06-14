@@ -4,45 +4,49 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SACR Proposals Library</title>
-  <meta name="description" content="Explore the SACR document library and read our core proposals for constitutional reform." />
+  <meta name="description" content="South Africans for Constitutional Reform - Proposals Library." />
+  <meta property="og:title" content="Proposals | SACR" />
+  <meta property="og:description" content="Browse our comprehensive archive of constitutional reform proposals, policy frameworks, and citizen demands." />
+  <meta property="og:image" content="https://www.sacr.com/assets/SACR Logo.png" />
+  <meta property="og:url" content="https://www.sacr.com/proposals.html" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="icon" href="assets/SACR Logo.png" type="image/png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+  <!-- Floating Logo -->
+  <div class="floating-logo">
+    <a href="index.html">
+      <img src="assets/SACR Logo.png" alt="SACR Logo" />
+    </a>
+  </div>
+
   <!-- Navigation -->
   <header class="nav-bar">
-    <div class="container nav-container">
-      <a href="index.html" class="nav-logo" aria-label="SACR Homepage">
-        <img src="assets/SACR Logo.png" alt="SACR Logo" />
-        SACR
-      </a>
-      <nav class="nav-links" aria-label="Main Navigation">
-        <a href="about.html" class="nav-link">About</a>
-        <a href="index.html#events" class="nav-link">Events</a>
-        <a href="proposals.html" class="nav-link">Proposals</a>
-        <a href="about.html#leadership" class="nav-link">Leadership</a>
+    <div class="container">
+      <nav class="nav-pill" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="proposals.html" class="nav-link active">PROPOSALS</a>
+        <a href="donate.html" class="nav-link">DONATE</a>
       </nav>
-      <div class="nav-actions">
-        <a href="index.html#petition" class="btn btn-outline" aria-label="Sign Petition">Sign Petition</a>
-        <a href="index.html#donate" class="btn btn-primary" aria-label="Donate">Donate</a>
-      </div>
-      <button class="menu-icon" aria-label="Toggle Navigation Menu">
-        <span></span><span></span><span></span>
-      </button>
     </div>
   </header>
 
   <!-- Library Header -->
-  <section class="library-header" style="margin-top: 80px; padding: 4rem 0 2rem; text-align: center; background-color: var(--color-bg-light); border-bottom: 1px solid #e5e7eb;">
-    <div class="container reveal">
-      <h1 style="font-size: 3rem; margin-bottom: 1rem; color: var(--color-primary); font-weight: 700; letter-spacing: -0.02em;">Proposals Library</h1>
-      <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem;">Browse our comprehensive archive of constitutional reform proposals, policy frameworks, and citizen demands.</p>
-      
-      <!-- Toolbar -->
+  <section class="hero hero-proposals">
+    <div class="hero-content reveal">
+      <h1>Proposals Library</h1>
+      <p style="max-width: 600px; margin: 0 auto;">Browse our comprehensive archive of constitutional reform proposals, policy frameworks, and citizen demands.</p>
+    </div>
+  </section>
+
+  <!-- Toolbar -->
+  <section class="container" style="margin-top: 2rem;">
       <div class="library-toolbar">
         <div class="search-wrapper">
           <input type="text" id="library-search" placeholder="Search proposals..." class="library-input" />
@@ -55,7 +59,6 @@
           <option value="economy">Economy</option>
         </select>
       </div>
-    </div>
   </section>
 
   <!-- Library Grid -->
@@ -63,7 +66,7 @@
     <div class="document-grid" id="document-grid">
       
       <!-- Doc 1 -->
-      <div class="doc-card" data-category="constitutional">
+      <div class="doc-card" id="preamble" data-category="constitutional">
         <div class="doc-badge constitutional">Constitutional</div>
         <h3 class="doc-title">Re-defining the Preamble</h3>
         <p class="doc-excerpt">A comprehensive proposal to restructure the foundational principles of the South African State to explicitly prioritize its indigenous and naturalized citizens.</p>
@@ -74,7 +77,7 @@
       </div>
 
       <!-- Doc 2 -->
-      <div class="doc-card" data-category="electoral">
+      <div class="doc-card" id="electoral" data-category="electoral">
         <div class="doc-badge electoral">Electoral</div>
         <h3 class="doc-title">Electoral Restructuring Framework</h3>
         <p class="doc-excerpt">Demanding direct accountability by changing how political representatives are elected, drastically reducing the power of party lists.</p>
@@ -96,7 +99,7 @@
       </div>
 
       <!-- Placeholder 4 -->
-      <div class="doc-card" data-category="economy">
+      <div class="doc-card" id="socio" data-category="economy">
         <div class="doc-badge economy">Economy</div>
         <h3 class="doc-title">Citizen-First Economic Charters</h3>
         <p class="doc-excerpt">Guidelines for overhauling state procurement and social grants to ensure the national budget serves the material interests of the people.</p>
@@ -107,7 +110,7 @@
       </div>
 
       <!-- Placeholder 5 -->
-      <div class="doc-card" data-category="constitutional">
+      <div class="doc-card" id="criminal" data-category="constitutional">
         <div class="doc-badge constitutional">Constitutional</div>
         <h3 class="doc-title">Judicial Accountability Act</h3>
         <p class="doc-excerpt">Proposing a civilian oversight mechanism to ensure the judiciary remains independent yet accountable to the population it serves.</p>
@@ -137,44 +140,36 @@
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="container reveal delay-2">
-      <div class="footer-grid">
-        <div>
-          <h3 class="footer-logo">
-            <img src="assets/SACR Logo.png" alt="SACR Logo" /> SACR
-          </h3>
-          <p class="footer-tagline">South Africans for Constitutional Reform</p>
-        </div>
-        <div>
-          <div class="footer-title">About</div>
-          <ul class="footer-links">
-            <li><a href="about.html">Our Mission</a></li>
-            <li><a href="about.html#leadership">Leadership</a></li>
-            <li><a href="index.html#events">News</a></li>
-          </ul>
-        </div>
-        <div>
-          <div class="footer-title">Events</div>
-          <ul class="footer-links">
-            <li><a href="index.html#events">Upcoming</a></li>
-            <li><a href="proposals.html">Campaigns</a></li>
-          </ul>
-        </div>
-        <div>
-          <div class="footer-title">Get Involved</div>
-          <ul class="footer-links">
-            <li><a href="index.html#petition">Sign Petition</a></li>
-            <li><a href="index.html#donate">Donate</a></li>
-          </ul>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-logo-col">
+        <div class="footer-logo">
+          <img src="assets/SACR Logo.png" alt="SACR Logo" loading="lazy" />
+          <span>SACR</span>
         </div>
       </div>
-      <div class="footer-bottom">
-        <div>&copy; 2026 SACR. All rights reserved.</div>
-        <div style="display: flex; gap: 1rem;">
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-        </div>
+      <div class="footer-col">
+        <h4>CONTACT</h4>
+        <p>+2758 203 468</p>
+        <p>info@sacr.com</p>
+        <p>www.sacr.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>SOCIAL MEDIA</h4>
+        <p><img src="https://api.iconify.design/mdi:facebook.svg?color=%23fff" width="16" style="vertical-align: middle; margin-right: 5px;" loading="lazy"> <a href="#">Facebook</a></p>
+        <p><img src="https://api.iconify.design/ri:twitter-x-fill.svg?color=%23fff" width="16" style="vertical-align: middle; margin-right: 5px;" loading="lazy"> <a href="#">Twitter/X</a></p>
+        <p><img src="https://api.iconify.design/logos:tiktok-icon.svg?color=%23fff" width="16" style="vertical-align: middle; margin-right: 5px;" loading="lazy"> <a href="#">TikTok</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>LINKS</h4>
+        <p><a href="#">Privacy Policy</a></p>
+        <p><a href="#">T&Cs</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; South Africans for Constitutional Reform</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a> | <a href="#">T&Cs</a>
       </div>
     </div>
   </footer>
@@ -186,7 +181,7 @@
     </div>
     <div class="cookie-actions">
       <button id="accept-cookies" class="btn btn-dark">Accept</button>
-      <button id="decline-cookies" class="btn btn-outline" style="color: var(--color-primary); border-color: #e5e7eb;">Decline</button>
+      <button id="decline-cookies" class="btn btn-outline">Decline</button>
     </div>
   </div>
 
