@@ -21,10 +21,10 @@
         SACR
       </a>
       <nav class="nav-links" aria-label="Main Navigation">
-        <a href="#about" class="nav-link">About</a>
+        <a href="about.html" class="nav-link">About</a>
         <a href="#events" class="nav-link">Events</a>
         <a href="proposals.html" class="nav-link">Proposals</a>
-        <a href="#leadership" class="nav-link">Leadership</a>
+        <a href="about.html#leadership" class="nav-link">Leadership</a>
       </nav>
       <div class="nav-actions">
         <a href="#petition" class="btn btn-outline" aria-label="Sign Petition">Sign Petition</a>
@@ -40,17 +40,17 @@
   <section class="hero">
     <div class="container reveal">
       <h1>Reform South Africa's Constitution and Prioritise Citizens</h1>
-      <div class="hero-buttons">
-        <a href="#petition" class="btn btn-primary">Sign the Petition</a>
-        <a href="#about" class="btn btn-outline">Learn More</a>
-      </div>
+        <div class="hero-actions">
+          <a href="#petition" class="btn btn-primary">Sign the Petition</a>
+          <a href="proposals.html" class="btn btn-outline">Read Our Proposals</a>
+        </div>
     </div>
   </section>
 
   <!-- Mission Section -->
   <section id="about" class="mission container reveal">
     <h2>Join us in our mission to reform the constitution and enforce accountability.</h2>
-    <a href="#leadership" class="btn btn-dark">Learn more</a>
+    <a href="about.html" class="btn btn-dark">Learn more</a>
     
     <div class="mission-split reveal delay-1">
       <div class="mission-quote">
@@ -68,7 +68,7 @@
     <div class="container reveal impact-container">
       <h2>Over <span id="signature-count" data-target="30138">30,138</span> signatures</h2>
       <p>Verified citizens submitted to the Joint Constitutional Review Committee (CRC)</p>
-      <button class="btn btn-dark">Our Impact</button>
+      <a href="proposals.html" class="btn btn-dark">Our Impact</a>
     </div>
   </section>
 
@@ -125,37 +125,34 @@
     </div>
     
     <div class="cards-grid reveal delay-1">
-      <div class="image-card" style="background-image: url('assets/sacr_card_1_1781404683930.png');" aria-label="Re-defining the Preamble image">
-        <h3>Re-defining the Preamble</h3>
-      </div>
-      <div class="image-card" style="background-image: url('assets/sacr_card_2_1781404696723.png');" aria-label="Electoral Restructuring image">
-        <h3>Electoral Restructuring</h3>
-      </div>
-      <div class="image-card" style="background-image: url('assets/immigration_nexus_bg.png');" aria-label="Immigration Nexus background">
-        <h3>Immigration Nexus</h3>
-      </div>
+        <div class="card" style="background-image: url('assets/sacr_card_1_1781404683930.png');">
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <h3>Re-defining the Preamble</h3>
+            <p>Prioritizing indigenous and naturalized citizens.</p>
+            <a href="proposals.html" class="btn btn-outline" style="display: block; width: 100%; text-align: center; margin-top: 1rem;">Read Proposal</a>
+          </div>
+        </div>
+        <div class="card" style="background-image: url('assets/sacr_card_2_1781404696723.png');">
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <h3>Electoral Restructuring</h3>
+            <p>Demanding direct accountability and removing party lists.</p>
+            <a href="proposals.html" class="btn btn-outline" style="display: block; width: 100%; text-align: center; margin-top: 1rem;">Read Proposal</a>
+          </div>
+        </div>
+        <div class="card" style="background-image: url('assets/immigration_nexus_bg.png');">
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <h3>Immigration Nexus</h3>
+            <p>Strict policy interventions on border control.</p>
+            <a href="proposals.html" class="btn btn-outline" style="display: block; width: 100%; text-align: center; margin-top: 1rem;">Read Proposal</a>
+          </div>
+        </div>
     </div>
   </section>
 
-  <!-- Leadership Section -->
-  <section id="leadership" class="leadership container">
-    <div class="proposals-header reveal">
-      <h2>Leadership</h2>
-      <p>The Architecture of a Civic Insurgency</p>
-    </div>
-    <div class="leadership-grid reveal delay-1">
-      <div class="leader">
-        <h3>Princess "Princy" Mthombeni</h3>
-        <span>Chairperson</span>
-        <p>An award-winning international communications specialist. Translating grassroots anger into highly structured digital campaigns.</p>
-      </div>
-      <div class="leader">
-        <h3>Refilwe Matenche</h3>
-        <span>Petition Starter & Co-Founder</span>
-        <p>A Chartered Accountant (CA(SA)). Providing immense corporate governance rigor and institutional credibility.</p>
-      </div>
-    </div>
-  </section>
+
 
   <!-- Events Section -->
   <section id="events" class="events container reveal">
@@ -166,7 +163,7 @@
     <div class="event-card">
       <h3>National Constitutional Dialogue</h3>
       <p>August 2026 &bull; Virtual & In-Person</p>
-      <button class="btn btn-outline btn-event">Register Interest</button>
+      <button class="btn btn-outline btn-event" onclick="alert('Event registration will open soon. Please sign our petition in the meantime!');">Register Interest</button>
     </div>
   </section>
 
@@ -183,9 +180,9 @@
         <div>
           <div class="footer-title">About</div>
           <ul class="footer-links">
-            <li><a href="#about">Our Mission</a></li>
-            <li><a href="#leadership">Leadership</a></li>
-            <li><a href="#impact">News</a></li>
+            <li><a href="about.html">Our Mission</a></li>
+            <li><a href="about.html#leadership">Leadership</a></li>
+            <li><a href="#events">News</a></li>
           </ul>
         </div>
         <div>
