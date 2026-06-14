@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SACR | South Africans for Constitutional Reform</title>
+  <meta name="description" content="A temporary, citizen-led civic body dedicated to reforming South Africa's constitution to prioritize citizens and enforce accountability." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/SACR Logo.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav-bar">
+    <div class="container nav-container">
+      <a href="/" class="nav-logo" aria-label="SACR Homepage">
+        <img src="assets/SACR Logo.png" alt="SACR Logo" />
+        SACR
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#events" class="nav-link">Events</a>
+        <a href="proposals.html" class="nav-link">Proposals</a>
+        <a href="#leadership" class="nav-link">Leadership</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#petition" class="btn btn-outline" aria-label="Sign Petition">Sign Petition</a>
+        <a href="#donate" class="btn btn-primary" aria-label="Donate">Donate</a>
+      </div>
+      <button class="menu-icon" aria-label="Toggle Navigation Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container reveal">
+      <h1>Reform South Africa's Constitution and Prioritise Citizens</h1>
+      <div class="hero-buttons">
+        <a href="#petition" class="btn btn-primary">Sign the Petition</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission Section -->
+  <section id="about" class="mission container reveal">
+    <h2>Join us in our mission to reform the constitution and enforce accountability.</h2>
+    <a href="#leadership" class="btn btn-dark">Learn more</a>
+    
+    <div class="mission-split reveal delay-1">
+      <div class="mission-quote">
+        "A 100% citizen-led, temporary civic body designed to intervene in the 2025 public engagement cycle."
+      </div>
+      <div class="mission-text">
+        <p style="margin-bottom: 1rem;"><strong>South Africans for Constitutional Reform (SACR)</strong> argues that the current constitutional framework no longer serves the material, economic, or security interests of indigenous and legally naturalized South African citizens.</p>
+        <p>Our mandate is one of planned obsolescence—we exist exclusively to secure structural reforms and will dissolve once our objectives are achieved. We demand a State that prioritizes its citizens in socio-economic resource allocation and immigration laws.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section id="impact" class="impact">
+    <div class="container reveal impact-container">
+      <h2>Over <span id="signature-count" data-target="30138">30,138</span> signatures</h2>
+      <p>Verified citizens submitted to the Joint Constitutional Review Committee (CRC)</p>
+      <button class="btn btn-dark">Our Impact</button>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section id="donate" class="cta-banner">
+    <div class="container reveal">
+      <h2>Support constitutional reform where it's needed most.</h2>
+      <div class="cta-widget-wrapper">
+        <div class="cta-widget">
+          <h3>Make a difference.</h3>
+          <form onsubmit="event.preventDefault();">
+            <div class="donate-frequency">
+              <button type="button" class="btn btn-dark freq-btn active">One-time</button>
+              <button type="button" class="btn btn-outline freq-btn">Monthly</button>
+            </div>
+            <div class="donate-options">
+              <button type="button" class="btn btn-outline" data-amount="50">R50</button>
+              <button type="button" class="btn btn-outline" data-amount="100">R100</button>
+              <button type="button" class="btn btn-outline selected" data-amount="250">R250</button>
+              <button type="button" class="btn btn-outline" data-amount="500">R500</button>
+              <button type="button" class="btn btn-outline" data-amount="1000">R1000</button>
+              <button type="button" class="btn btn-outline custom-btn">Custom</button>
+            </div>
+            <div class="custom-amount-wrapper">
+              <input type="number" id="custom-amount" placeholder="Enter custom amount (R)" min="10" />
+            </div>
+            <button type="submit" class="btn btn-dark donate-submit">Donate via BackaBuddy</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Petition Section -->
+  <section id="petition" class="container reveal petition-section">
+    <h2>Sign the Petition</h2>
+    <p>Join over 30,000 citizens in demanding a State that prioritizes its people. Add your voice to the constitutional reform movement.</p>
+    <form class="petition-form">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <input type="text" placeholder="South African ID Number" required />
+      <button type="submit" class="btn btn-dark">Submit Signature</button>
+    </form>
+  </section>
+
+  <!-- Proposals Section -->
+  <section id="proposals" class="proposals container">
+    <div class="proposals-header reveal" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem;">
+      <div>
+        <h2>Key Proposals</h2>
+        <p>Our core demands to restructure the State's obligations to its people.</p>
+      </div>
+      <a href="proposals.html" class="btn btn-outline" style="color: var(--color-primary); border-color: var(--color-primary);">View Full Library</a>
+    </div>
+    
+    <div class="cards-grid reveal delay-1">
+      <div class="image-card" style="background-image: url('assets/sacr_card_1_1781404683930.png');" aria-label="Re-defining the Preamble image">
+        <h3>Re-defining the Preamble</h3>
+      </div>
+      <div class="image-card" style="background-image: url('assets/sacr_card_2_1781404696723.png');" aria-label="Electoral Restructuring image">
+        <h3>Electoral Restructuring</h3>
+      </div>
+      <div class="image-card" style="background-image: url('assets/immigration_nexus_bg.png');" aria-label="Immigration Nexus background">
+        <h3>Immigration Nexus</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership Section -->
+  <section id="leadership" class="leadership container">
+    <div class="proposals-header reveal">
+      <h2>Leadership</h2>
+      <p>The Architecture of a Civic Insurgency</p>
+    </div>
+    <div class="leadership-grid reveal delay-1">
+      <div class="leader">
+        <h3>Princess "Princy" Mthombeni</h3>
+        <span>Chairperson</span>
+        <p>An award-winning international communications specialist. Translating grassroots anger into highly structured digital campaigns.</p>
+      </div>
+      <div class="leader">
+        <h3>Refilwe Matenche</h3>
+        <span>Petition Starter & Co-Founder</span>
+        <p>A Chartered Accountant (CA(SA)). Providing immense corporate governance rigor and institutional credibility.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events Section -->
+  <section id="events" class="events container reveal">
+    <div class="proposals-header">
+      <h2>Upcoming Events</h2>
+      <p>Join us on the ground and participate in our upcoming engagements.</p>
+    </div>
+    <div class="event-card">
+      <h3>National Constitutional Dialogue</h3>
+      <p>August 2026 &bull; Virtual & In-Person</p>
+      <button class="btn btn-outline btn-event">Register Interest</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container reveal">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-logo">
+            <img src="assets/SACR Logo.png" alt="SACR Logo" /> SACR
+          </h3>
+          <p class="footer-tagline">South Africans for Constitutional Reform</p>
+        </div>
+        <div>
+          <div class="footer-title">About</div>
+          <ul class="footer-links">
+            <li><a href="#about">Our Mission</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#impact">News</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Events</div>
+          <ul class="footer-links">
+            <li><a href="#events">Upcoming</a></li>
+            <li><a href="#proposals">Campaigns</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Get Involved</div>
+          <ul class="footer-links">
+            <li><a href="#petition">Sign Petition</a></li>
+            <li><a href="#donate">Donate</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 SACR. All rights reserved.</div>
+        <div style="display: flex; gap: 1rem;">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookie-banner" class="cookie-banner">
+    <div class="cookie-content">
+      <p>We use cookies to improve your experience and ensure compliance with the Protection of Personal Information Act (POPIA). By continuing to use this site, you agree to our use of cookies and our <a href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+    </div>
+    <div class="cookie-actions">
+      <button id="accept-cookies" class="btn btn-dark">Accept</button>
+      <button id="decline-cookies" class="btn btn-outline" style="color: var(--color-primary); border-color: #e5e7eb;">Decline</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

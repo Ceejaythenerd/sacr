@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SACR Proposals Library</title>
+  <meta name="description" content="Explore the SACR document library and read our core proposals for constitutional reform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/SACR Logo.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav-bar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo" aria-label="SACR Homepage">
+        <img src="assets/SACR Logo.png" alt="SACR Logo" />
+        SACR
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="index.html#events" class="nav-link">Events</a>
+        <a href="proposals.html" class="nav-link">Proposals</a>
+        <a href="index.html#leadership" class="nav-link">Leadership</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#petition" class="btn btn-outline" aria-label="Sign Petition">Sign Petition</a>
+        <a href="index.html#donate" class="btn btn-primary" aria-label="Donate">Donate</a>
+      </div>
+      <button class="menu-icon" aria-label="Toggle Navigation Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Library Header -->
+  <section class="library-header" style="margin-top: 80px; padding: 4rem 0 2rem; text-align: center; background-color: var(--color-bg-light); border-bottom: 1px solid #e5e7eb;">
+    <div class="container reveal">
+      <h1 style="font-size: 3rem; margin-bottom: 1rem; color: var(--color-primary); font-weight: 700; letter-spacing: -0.02em;">Proposals Library</h1>
+      <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem;">Browse our comprehensive archive of constitutional reform proposals, policy frameworks, and citizen demands.</p>
+      
+      <!-- Toolbar -->
+      <div class="library-toolbar">
+        <div class="search-wrapper">
+          <input type="text" id="library-search" placeholder="Search proposals..." class="library-input" />
+        </div>
+        <select id="library-filter" class="library-input">
+          <option value="all">All Categories</option>
+          <option value="constitutional">Constitutional</option>
+          <option value="electoral">Electoral</option>
+          <option value="immigration">Immigration</option>
+          <option value="economy">Economy</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library Grid -->
+  <section class="library-content container reveal delay-1" style="padding: 4rem 2rem; min-height: 50vh;">
+    <div class="document-grid" id="document-grid">
+      
+      <!-- Doc 1 -->
+      <div class="doc-card" data-category="constitutional">
+        <div class="doc-badge constitutional">Constitutional</div>
+        <h3 class="doc-title">Re-defining the Preamble</h3>
+        <p class="doc-excerpt">A comprehensive proposal to restructure the foundational principles of the South African State to explicitly prioritize its indigenous and naturalized citizens.</p>
+        <div class="doc-meta">
+          <span>March 2026</span>
+          <button class="btn btn-outline btn-sm read-doc-btn">Read Proposal</button>
+        </div>
+      </div>
+
+      <!-- Doc 2 -->
+      <div class="doc-card" data-category="electoral">
+        <div class="doc-badge electoral">Electoral</div>
+        <h3 class="doc-title">Electoral Restructuring Framework</h3>
+        <p class="doc-excerpt">Demanding direct accountability by changing how political representatives are elected, drastically reducing the power of party lists.</p>
+        <div class="doc-meta">
+          <span>April 2026</span>
+          <button class="btn btn-outline btn-sm read-doc-btn">Read Proposal</button>
+        </div>
+      </div>
+
+      <!-- Doc 3 -->
+      <div class="doc-card" data-category="immigration">
+        <div class="doc-badge immigration">Immigration</div>
+        <h3 class="doc-title">The Immigration Nexus</h3>
+        <p class="doc-excerpt">A strict policy intervention framework aimed at reforming border control and prioritizing socio-economic resources for citizens over economic migrants.</p>
+        <div class="doc-meta">
+          <span>May 2026</span>
+          <button class="btn btn-outline btn-sm read-doc-btn">Read Proposal</button>
+        </div>
+      </div>
+
+      <!-- Placeholder 4 -->
+      <div class="doc-card" data-category="economy">
+        <div class="doc-badge economy">Economy</div>
+        <h3 class="doc-title">Citizen-First Economic Charters</h3>
+        <p class="doc-excerpt">Guidelines for overhauling state procurement and social grants to ensure the national budget serves the material interests of the people.</p>
+        <div class="doc-meta">
+          <span>June 2026</span>
+          <button class="btn btn-outline btn-sm read-doc-btn">Read Proposal</button>
+        </div>
+      </div>
+
+      <!-- Placeholder 5 -->
+      <div class="doc-card" data-category="constitutional">
+        <div class="doc-badge constitutional">Constitutional</div>
+        <h3 class="doc-title">Judicial Accountability Act</h3>
+        <p class="doc-excerpt">Proposing a civilian oversight mechanism to ensure the judiciary remains independent yet accountable to the population it serves.</p>
+        <div class="doc-meta">
+          <span>July 2026</span>
+          <button class="btn btn-outline btn-sm read-doc-btn">Read Proposal</button>
+        </div>
+      </div>
+
+      <!-- Placeholder 6 -->
+      <div class="doc-card" data-category="electoral">
+        <div class="doc-badge electoral">Electoral</div>
+        <h3 class="doc-title">Campaign Finance Transparency</h3>
+        <p class="doc-excerpt">A legal framework requiring absolute transparency in how political campaigns are funded to prevent corporate and foreign capture of the state.</p>
+        <div class="doc-meta">
+          <span>August 2026</span>
+          <button class="btn btn-outline btn-sm read-doc-btn">Read Proposal</button>
+        </div>
+      </div>
+
+    </div>
+    
+    <!-- No Results State -->
+    <div id="no-results" style="display: none; text-align: center; padding: 4rem; color: var(--color-text-muted);">
+      <h3>No proposals found matching your criteria.</h3>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container reveal delay-2">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-logo">
+            <img src="assets/SACR Logo.png" alt="SACR Logo" /> SACR
+          </h3>
+          <p class="footer-tagline">South Africans for Constitutional Reform</p>
+        </div>
+        <div>
+          <div class="footer-title">About</div>
+          <ul class="footer-links">
+            <li><a href="index.html#about">Our Mission</a></li>
+            <li><a href="index.html#leadership">Leadership</a></li>
+            <li><a href="index.html#impact">News</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Events</div>
+          <ul class="footer-links">
+            <li><a href="index.html#events">Upcoming</a></li>
+            <li><a href="proposals.html">Campaigns</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Get Involved</div>
+          <ul class="footer-links">
+            <li><a href="index.html#petition">Sign Petition</a></li>
+            <li><a href="index.html#donate">Donate</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 SACR. All rights reserved.</div>
+        <div style="display: flex; gap: 1rem;">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookie-banner" class="cookie-banner">
+    <div class="cookie-content">
+      <p>We use cookies to improve your experience and ensure compliance with the Protection of Personal Information Act (POPIA). By continuing to use this site, you agree to our use of cookies and our <a href="#" style="text-decoration: underline;">Privacy Policy</a>.</p>
+    </div>
+    <div class="cookie-actions">
+      <button id="accept-cookies" class="btn btn-dark">Accept</button>
+      <button id="decline-cookies" class="btn btn-outline" style="color: var(--color-primary); border-color: #e5e7eb;">Decline</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
