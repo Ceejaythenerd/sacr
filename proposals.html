@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -28,6 +28,14 @@
   <!-- Navigation -->
   <header class="nav-bar">
     <div class="container">
+      <div class="mobile-logo">
+        <a href="index.html"><img src="assets/SACR Logo.png" alt="SACR Logo" /></a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <nav class="nav-pill" aria-label="Main Navigation">
         <a href="index.html" class="nav-link">HOME</a>
         <a href="about.html" class="nav-link">ABOUT</a>
@@ -72,7 +80,7 @@
         <p class="doc-excerpt">A comprehensive proposal to restructure the foundational principles of the South African State to explicitly prioritize its indigenous and naturalized citizens.</p>
         <div class="doc-meta">
           <span>March 2026</span>
-          <a href="#" class="btn btn-outline btn-sm read-doc-btn" onclick="alert('Document viewing will be available after launch.'); return false;">Read Proposal</a>
+          <a href="#" class="btn btn-outline btn-sm read-doc-btn">Read Proposal</a>
         </div>
       </div>
 
@@ -83,7 +91,7 @@
         <p class="doc-excerpt">Demanding direct accountability by changing how political representatives are elected, drastically reducing the power of party lists.</p>
         <div class="doc-meta">
           <span>April 2026</span>
-          <a href="#" class="btn btn-outline btn-sm read-doc-btn" onclick="alert('Document viewing will be available after launch.'); return false;">Read Proposal</a>
+          <a href="#" class="btn btn-outline btn-sm read-doc-btn">Read Proposal</a>
         </div>
       </div>
 
@@ -94,7 +102,7 @@
         <p class="doc-excerpt">A strict policy intervention framework aimed at reforming border control and prioritizing socio-economic resources for citizens over economic migrants.</p>
         <div class="doc-meta">
           <span>May 2026</span>
-          <a href="#" class="btn btn-outline btn-sm read-doc-btn" onclick="alert('Document viewing will be available after launch.'); return false;">Read Proposal</a>
+          <a href="#" class="btn btn-outline btn-sm read-doc-btn">Read Proposal</a>
         </div>
       </div>
 
@@ -105,7 +113,7 @@
         <p class="doc-excerpt">Guidelines for overhauling state procurement and social grants to ensure the national budget serves the material interests of the people.</p>
         <div class="doc-meta">
           <span>June 2026</span>
-          <a href="#" class="btn btn-outline btn-sm read-doc-btn" onclick="alert('Document viewing will be available after launch.'); return false;">Read Proposal</a>
+          <a href="#" class="btn btn-outline btn-sm read-doc-btn">Read Proposal</a>
         </div>
       </div>
 
@@ -116,7 +124,7 @@
         <p class="doc-excerpt">Proposing a civilian oversight mechanism to ensure the judiciary remains independent yet accountable to the population it serves.</p>
         <div class="doc-meta">
           <span>July 2026</span>
-          <a href="#" class="btn btn-outline btn-sm read-doc-btn" onclick="alert('Document viewing will be available after launch.'); return false;">Read Proposal</a>
+          <a href="#" class="btn btn-outline btn-sm read-doc-btn">Read Proposal</a>
         </div>
       </div>
 
@@ -127,7 +135,7 @@
         <p class="doc-excerpt">A legal framework requiring absolute transparency in how political campaigns are funded to prevent corporate and foreign capture of the state.</p>
         <div class="doc-meta">
           <span>August 2026</span>
-          <a href="#" class="btn btn-outline btn-sm read-doc-btn" onclick="alert('Document viewing will be available after launch.'); return false;">Read Proposal</a>
+          <a href="#" class="btn btn-outline btn-sm read-doc-btn">Read Proposal</a>
         </div>
       </div>
 
@@ -138,6 +146,15 @@
       <h3>No proposals found matching your criteria.</h3>
     </div>
   </section>
+
+  <!-- Proposal Modal -->
+  <div id="proposal-modal" class="modal-overlay">
+    <div class="modal-box">
+      <h3>Coming Soon</h3>
+      <p>Full proposal documents will be available for download after the official launch. Stay tuned for detailed policy frameworks and legal analysis.</p>
+      <button id="modal-close-btn" class="modal-close">Got It</button>
+    </div>
+  </div>
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -150,9 +167,9 @@
       </div>
       <div class="footer-col">
         <h4>CONTACT</h4>
-        <p>+2758 203 468</p>
-        <p>info@sacr.com</p>
-        <p>www.sacr.com</p>
+        <p><a href="tel:+27582034068" style="color: white;">+2758 203 4068</a></p>
+        <p><a href="mailto:info@sacr.com" style="color: white;">info@sacr.com</a></p>
+        <p><a href="https://www.sacr.com" style="color: white;">www.sacr.com</a></p>
       </div>
       <div class="footer-col">
         <h4>SOCIAL MEDIA</h4>
@@ -167,10 +184,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>&copy; South Africans for Constitutional Reform</p>
-      <div class="footer-bottom-links">
-        <a href="#">Privacy Policy</a> | <a href="#">T&Cs</a>
-      </div>
+      <p>&copy; <span class="copyright-year"></span> South Africans for Constitutional Reform</p>
     </div>
   </footer>
 

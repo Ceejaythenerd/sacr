@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -28,6 +28,14 @@
   <!-- Navigation -->
   <header class="nav-bar">
     <div class="container">
+      <div class="mobile-logo">
+        <a href="index.html"><img src="assets/SACR Logo.png" alt="SACR Logo" /></a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <nav class="nav-pill" aria-label="Main Navigation">
         <a href="index.html" class="nav-link">HOME</a>
         <a href="about.html" class="nav-link">ABOUT</a>
@@ -47,11 +55,46 @@
 
   <!-- Content Section -->
   <section class="container reveal" style="padding: 4rem 0; min-height: 50vh;">
-    <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-      <h2 style="font-weight: 800; font-size: 2.5rem; margin-bottom: 1.5rem; color: var(--color-primary);">Contribute on BackaBuddy</h2>
-      <p style="font-size: 1.1rem; color: var(--color-text-muted); margin-bottom: 3rem; line-height: 1.6;">Full text about Parliamentary silence and crowding a legal action. We need your support to ensure the voice of the people is heard and legally codified. Please support our BackaBuddy campaign to fund these essential civic and legal efforts.</p>
+    <div class="donate-hero-content">
+      <h2 class="donate-heading">Fund the Fight for Reform</h2>
+      <p class="donate-description">Our legal action against Parliamentary silence requires resources. Every contribution directly funds court filings, legal counsel, and civic mobilisation. We are fully transparent — every Rand is accounted for via BackaBuddy's verified platform.</p>
       
+      <!-- Impact Cards -->
+      <div class="impact-grid">
+        <div class="impact-card">
+          <div class="impact-amount">R100</div>
+          <div class="impact-label">Document Filing</div>
+          <div class="impact-desc">Covers administrative costs for filing official court documents and correspondence with Parliament.</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-amount">R500</div>
+          <div class="impact-label">Legal Research</div>
+          <div class="impact-desc">Funds one hour of constitutional legal research and policy analysis by qualified advocates.</div>
+        </div>
+        <div class="impact-card">
+          <div class="impact-amount">R1,000+</div>
+          <div class="impact-label">Court Representation</div>
+          <div class="impact-desc">Contributes toward senior counsel representation in High Court proceedings for constitutional review.</div>
+        </div>
+      </div>
+
       <a href="https://www.backabuddy.co.za" target="_blank" rel="noopener noreferrer" class="btn btn-red" style="font-size: 1.25rem; padding: 1rem 3rem;">CONTRIBUTE ON BACKABUDDY</a>
+
+      <!-- Trust Signals -->
+      <div class="trust-signals">
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>BackaBuddy Verified</span>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          <span>100% Transparent</span>
+        </div>
+        <div class="trust-item">
+          <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Citizen-Led Initiative</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -66,9 +109,9 @@
       </div>
       <div class="footer-col">
         <h4>CONTACT</h4>
-        <p>+2758 203 468</p>
-        <p>info@sacr.com</p>
-        <p>www.sacr.com</p>
+        <p><a href="tel:+27582034068" style="color: white;">+2758 203 4068</a></p>
+        <p><a href="mailto:info@sacr.com" style="color: white;">info@sacr.com</a></p>
+        <p><a href="https://www.sacr.com" style="color: white;">www.sacr.com</a></p>
       </div>
       <div class="footer-col">
         <h4>SOCIAL MEDIA</h4>
@@ -83,10 +126,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>&copy; South Africans for Constitutional Reform</p>
-      <div class="footer-bottom-links">
-        <a href="#">Privacy Policy</a> | <a href="#">T&Cs</a>
-      </div>
+      <p>&copy; <span class="copyright-year"></span> South Africans for Constitutional Reform</p>
     </div>
   </footer>
 
